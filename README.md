@@ -4,7 +4,7 @@ Autonomous code quality analysis and multi-model coordination infrastructure.
 
 ## The problem
 
-Getting useful code review from an AI assistant usually means asking it directly and taking whatever it says. There's no structural check on that — no second opinion, no consistency pass across a whole codebase, no coordination when more than one model is involved in producing or reviewing the same work.
+Getting useful code review from an AI assistant usually means asking it directly and taking whatever it says. There's no structural check on that - no second opinion, no consistency pass across a whole codebase, no coordination when more than one model is involved in producing or reviewing the same work.
 
 ## What it does
 
@@ -12,4 +12,4 @@ SHIM handles two related jobs: automated code-quality analysis that runs indepen
 
 ## Part of a system
 
-SHIM is one piece of a larger cognitive-infrastructure stack — memory, maintenance, adversarial testing, and session continuity as separate, composable layers. See [davidkirsch.me/builds](https://davidkirsch.me/builds) for the rest.
+SHIM is one piece of a larger cognitive-infrastructure stack: memory, maintenance, adversarial testing, and session continuity as separate, composable layers. See [davidkirsch.me/builds](https://davidkirsch.me/builds) for the rest.
