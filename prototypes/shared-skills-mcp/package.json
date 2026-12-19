@@ -1,0 +1,13 @@
+{
+  "name": "shared-skills-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal local MCP server that serves shared global instructions as a skill.",
+  "bin": { "shared-skills-mcp": "./server.mjs" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
